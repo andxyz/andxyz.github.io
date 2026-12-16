@@ -1,2 +1,7 @@
 [tools]
 ruby = "latest"
+zizmor = "latest"
+
+[tasks.lint]
+description = "Check the GitHub Actions workflows for security problems"
+run = "zizmor .github/workflows"
