@@ -15,3 +15,5 @@ group :development do
   # tasks
   gem 'rake'
 end
+
+gem "bigdecimal", ">= 4.1"
